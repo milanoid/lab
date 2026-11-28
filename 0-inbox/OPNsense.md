@@ -1,0 +1,13 @@
+- LAN (em0): 10.10.10.1/24 - integrated NIC
+- OPT1 (bge):  10.10.20.1/24 
+- WAN (bge0):
+
+
+
+HW
+
+- Lenovo ThinkCenter i3, 8 GB, 128 SSD
+
+user: root
+
+- [ ] repo for terraform, [provider](https://registry.terraform.io/providers/browningluke/opnsense/latest/docs) 
