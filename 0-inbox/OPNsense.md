@@ -10,4 +10,5 @@ HW
 
 user: root
 
-- [ ] repo for terraform, [provider](https://registry.terraform.io/providers/browningluke/opnsense/latest/docs) 
+- [x] repo for terraform, [provider](https://registry.terraform.io/providers/browningluke/opnsense/latest/docs)  https://github.com/milanoid-labs/opnsense-config-terraform
+- [ ] 
