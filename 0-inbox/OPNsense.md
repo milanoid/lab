@@ -11,4 +11,10 @@ HW
 user: root
 
 - [x] repo for terraform, [provider](https://registry.terraform.io/providers/browningluke/opnsense/latest/docs)  https://github.com/milanoid-labs/opnsense-config-terraform
-- [ ] 
+
+
+
+
+asus dhcp list export
+
+- [x] `/Users/milan/Downloads/asus-dhcp-static.csv`
