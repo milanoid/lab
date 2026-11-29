@@ -18,3 +18,8 @@ user: root
 asus dhcp list export
 
 - [x] `/Users/milan/Downloads/asus-dhcp-static.csv`
+
+
+OPNsense/Asus config copy
+
+- [ ] 
