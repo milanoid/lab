@@ -22,4 +22,6 @@ asus dhcp list export
 
 OPNsense/Asus config copy
 
-- [ ] 
+- [ ] PR https://github.com/milanoid-labs/opnsense-config-terraform/pull/2
+- [x] `tofu` user, API key `~/Downloads/OPNsense.internal_tofu_apikey.txt`
+- [x] `~/.config/opnsense-config-terraform.env`
