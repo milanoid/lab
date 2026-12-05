@@ -237,6 +237,10 @@ kubectl apply -f smoke-cirros.yaml
 
 https://kubevirt.io/user-guide/user_workloads/virtctl_client_tool/
 
+- allows to manage the vms running the GHA jobs
+- these are short-lived
+- do not confuse kubevirt VM with the Node VM running on Proxmox (`ssh kubevirt01`)
+
 ```bash
 brew install virtctl
 
@@ -251,6 +255,7 @@ to see console logs of the throwaway vm:
 # didn't work
 virtctl console smoke-cirros
 ```
+
 
 
 ---
