@@ -49,7 +49,14 @@ castra ssh homelab-os-2
 ### repo
 
 - [x] https://github.com/milanoid-labs/homelab-os-2
-- [x] init project files pushed\
+- [x] init project files pushed
+
+
+### dev env @ proxmox/VM
+
+
+- mise
+- neovim with my config
 
 
 
