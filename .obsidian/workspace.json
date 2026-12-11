@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4-archives/K3s additional agent node.md",
+                "file": "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "K3s additional agent node"
+              "title": "00 - Castra, project setup"
             }
           }
         ]
@@ -182,8 +182,11 @@
   },
   "active": "362711e036270b45",
   "lastOpenFiles": [
-    "4-archives/KubeVirt - VMs managed by Kubernetes.md",
+    "1-projects/Devsy.md",
+    "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
+    "1-projects/Kubecraft - Homelab OS - Part2",
     "4-archives/K3s additional agent node.md",
+    "4-archives/KubeVirt - VMs managed by Kubernetes.md",
     "0-inbox/OPNsense.md",
     "4-archives/Action Runner Controller.md",
     "0-inbox/Framework Desktop as llmbox.md",
@@ -206,8 +209,6 @@
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/06 - Application Instrumentation.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/05 - Dashboarding & Visualization.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/04 - PromQL.md",
-    "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/02 - Observability Fundamentals.md",
-    "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/03 - Prometheus Fundamentals.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/Prometheus_Certified_Associate-1.pdf",
     "Pasted image 20260921124949.png",
     "Pasted image 20260913153641.png",
@@ -227,7 +228,6 @@
     "Pasted image 20260728105650.png",
     "1-projects/Kubecraft - DevOps OS - Part2/DevOps Masterclass/Module 6 - K3d",
     "4-archives/ArgoCD (CAPA)/CAPA course",
-    "4-archives/ArgoCD (CAPA)",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
