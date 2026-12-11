@@ -30,7 +30,7 @@ Hi milanoid! You've successfully authenticated, but GitHub does not provide shel
 ```
 
 
-### Mischa's project files
+### Mischa's project files in the VM
 
 `~/homelab-os-2` - with Mischa's project files
 
@@ -44,3 +44,9 @@ castra up
 # connect to container
 castra ssh homelab-os-2
 ```
+
+
+### repo
+
+- [x] https://github.com/milanoid-labs/homelab-os-2
+
