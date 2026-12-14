@@ -33,7 +33,7 @@
       {
         "id": "59336a430b6c4ea8",
         "type": "tabs",
-        "dimension": 25.34854245880862,
+        "dimension": 16.051364365971107,
         "children": [
           {
             "id": "9f5491a4de1aa2c3",
@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "kubevir",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -57,7 +57,7 @@
       {
         "id": "9ffca32d52fafdb3",
         "type": "tabs",
-        "dimension": 74.65145754119138,
+        "dimension": 83.94863563402889,
         "children": [
           {
             "id": "e6e596ef8a2b8255",
@@ -182,11 +182,12 @@
   },
   "active": "362711e036270b45",
   "lastOpenFiles": [
-    "1-projects/Devsy.md",
+    "4-archives/Proxmox/Nexus - Proxmox LXC.md",
+    "4-archives/KubeVirt - VMs managed by Kubernetes.md",
     "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
+    "1-projects/Devsy.md",
     "1-projects/Kubecraft - Homelab OS - Part2",
     "4-archives/K3s additional agent node.md",
-    "4-archives/KubeVirt - VMs managed by Kubernetes.md",
     "0-inbox/OPNsense.md",
     "4-archives/Action Runner Controller.md",
     "0-inbox/Framework Desktop as llmbox.md",
@@ -195,7 +196,6 @@
     "4-archives/Graviton.md",
     "4-archives/Linux Days 2026.md",
     "4-archives/ArgoCD (CAPA)/02 - Argo CD.md",
-    "4-archives/Proxmox/Nexus - Proxmox LXC.md",
     "4-archives/Kubernetes HomeLab/02 - HomeLab - K3s install.md",
     "4-archives/HomeLab Maintenance.md",
     "4-archives/Kubecraft - DevOps OS - Part1/Kubernetes Fundamentals/Part 3.2 - Services.md",

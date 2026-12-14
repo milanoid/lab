@@ -56,7 +56,12 @@ castra ssh homelab-os-2
 
 
 - mise
-- neovim with my config
+- [ ] neovim with my config
+
+
+----
+
+
 
 
 
