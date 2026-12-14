@@ -78,8 +78,11 @@ fixing up nvim (errors on Mac) + updates
 
 ### ai system prompt
 
+- [x] https://github.com/milanoid-labs/homelab-os-2/blob/main/homelab-os-2-support-prompt.md
 
+```bash
 
+```
 
 ----
 
