@@ -54,7 +54,7 @@ castra ssh homelab-os-2
 
 ### dev env in the devcontainer
 
-- [ ] neovim with my config https://github.com/milanoid-labs/homelab-os-2/pull/2
+- [x] neovim with my config https://github.com/milanoid-labs/homelab-os-2/pull/2
 
 +
 
@@ -74,7 +74,12 @@ castra up homelab-os-2 --recreate
 fixing up nvim (errors on Mac) + updates
 
 - [x] https://github.com/milanoid/dotfiles/pull/2
-- [ ] https://github.com/milanoid-labs/homelab-os-2/pull/3
+- [x] https://github.com/milanoid-labs/homelab-os-2/pull/3
+
+### ai system prompt
+
+
+
 
 ----
 
