@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
+                "file": "1-projects/Kubecraft - Homelab OS - Part2/01 - the server.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00 - Castra, project setup"
+              "title": "01 - the server"
             }
           }
         ]
@@ -182,9 +182,10 @@
   },
   "active": "362711e036270b45",
   "lastOpenFiles": [
+    "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
+    "1-projects/Kubecraft - Homelab OS - Part2/01 - the server.md",
     "4-archives/Proxmox/Nexus - Proxmox LXC.md",
     "4-archives/KubeVirt - VMs managed by Kubernetes.md",
-    "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
     "1-projects/Devsy.md",
     "1-projects/Kubecraft - Homelab OS - Part2",
     "4-archives/K3s additional agent node.md",
@@ -208,7 +209,6 @@
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/08 - Push Gateway.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/06 - Application Instrumentation.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/05 - Dashboarding & Visualization.md",
-    "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/04 - PromQL.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/Prometheus_Certified_Associate-1.pdf",
     "Pasted image 20260921124949.png",
     "Pasted image 20260913153641.png",
