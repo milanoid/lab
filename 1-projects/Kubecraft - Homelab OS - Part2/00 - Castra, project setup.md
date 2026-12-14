@@ -52,11 +52,24 @@ castra ssh homelab-os-2
 - [x] init project files pushed
 
 
-### dev env @ proxmox/VM
+### dev env in the devcontainer
+
+- [ ] neovim with my config https://github.com/milanoid-labs/homelab-os-2/pull/2
+
++
+
+```bash
+# ~/.config/castra/config.yaml in the vm where 
+dotfiles:
+  repo: git@github.com:you/dotfiles.git
+  install: sudo apt-get update && sudo apt-get install -y stow && stow -t ~ nvim
+```
 
 
-- mise
-- [ ] neovim with my config
+
+```shell
+castra up homelab-os-2 --recreate
+```
 
 
 ----
