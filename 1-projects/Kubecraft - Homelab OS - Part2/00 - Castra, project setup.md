@@ -73,7 +73,8 @@ castra up homelab-os-2 --recreate
 
 fixing up nvim (errors on Mac) + updates
 
-- [ ] https://github.com/milanoid/dotfiles/pull/2
+- [x] https://github.com/milanoid/dotfiles/pull/2
+- [ ] https://github.com/milanoid-labs/homelab-os-2/pull/3
 
 ----
 
