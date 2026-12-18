@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-projects/Kubecraft - Homelab OS - Part2/01 - the server.md",
+                "file": "4-archives/tmux.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01 - the server"
+              "title": "tmux"
             }
           }
         ]
@@ -33,7 +33,7 @@
       {
         "id": "59336a430b6c4ea8",
         "type": "tabs",
-        "dimension": 16.051364365971107,
+        "dimension": 67.88874841972186,
         "children": [
           {
             "id": "9f5491a4de1aa2c3",
@@ -41,7 +41,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Windows",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -57,7 +57,7 @@
       {
         "id": "9ffca32d52fafdb3",
         "type": "tabs",
-        "dimension": 83.94863563402889,
+        "dimension": 32.11125158027813,
         "children": [
           {
             "id": "e6e596ef8a2b8255",
@@ -180,10 +180,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9f5491a4de1aa2c3",
+  "active": "362711e036270b45",
   "lastOpenFiles": [
-    "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
     "1-projects/Kubecraft - Homelab OS - Part2/01 - the server.md",
+    "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
     "4-archives/Proxmox/Nexus - Proxmox LXC.md",
     "4-archives/KubeVirt - VMs managed by Kubernetes.md",
     "1-projects/Devsy.md",
