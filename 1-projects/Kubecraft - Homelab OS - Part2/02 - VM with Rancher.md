@@ -10,3 +10,10 @@ qm config 100
 ```
 
 - run the ubuntu server install wizard, user milan (password in praetorium LastPass )
+
+ubuntu VM access
+
+```bash
+# from devcontainer
+ssh milan@10.160.0.240
+```
