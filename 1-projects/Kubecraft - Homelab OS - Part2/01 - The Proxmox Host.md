@@ -34,3 +34,7 @@ ssh pubkey
 ```bash
 root@hpmini03:/# ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub 256 SHA256:WmGMBUnK4JQ/C9A6+H1613bLJ4n41Fl1uHk4+RkrMeA root@hpmini03 (ED25519)
 ```
+
+
+
+Proxmox installed, UI available at https://192.168.1.233:8006/ (login with root)
