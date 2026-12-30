@@ -8,3 +8,6 @@ Todo
 - [x] cpu + thermal paste
 - [ ] sell old i3-7100t and 2x8 GB so-dimm ddr4
 
+---
+
+

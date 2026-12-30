@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
+                "file": "1-projects/Kubecraft - Homelab OS - Part2/01 - The Proxmox Host.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00 - Castra, project setup"
+              "title": "01 - The Proxmox Host"
             }
           }
         ]
@@ -185,8 +185,8 @@
   },
   "active": "4911892b225554fd",
   "lastOpenFiles": [
-    "1-projects/Kubecraft - Homelab OS - Part2/01 - the server.md",
     "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
+    "1-projects/Kubecraft - Homelab OS - Part2/01 - The Proxmox Host.md",
     "4-archives/tmux.md",
     "4-archives/Proxmox/Nexus - Proxmox LXC.md",
     "4-archives/KubeVirt - VMs managed by Kubernetes.md",
