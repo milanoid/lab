@@ -38,3 +38,14 @@ root@hpmini03:/# ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub 256 SHA256:WmG
 
 
 Proxmox installed, UI available at https://192.168.1.233:8006/ (login with root)
+
+and via Tailscale https://10.160.0.1:8006/
+
+As a client use the castra VM, on my work Mac I can't use Tailscale
+
+```bash
+# install on VM homelab-os-pt2
+curl -fsSL https://tailscale.com/install.sh | sh
+sudo tailscale up --accept-routes --accept-dns=false
+ip route get 10.160.0.1
+```
