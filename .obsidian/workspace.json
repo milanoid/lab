@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-projects/Kubecraft - Homelab OS - Part2/01 - The Proxmox Host.md",
+                "file": "1-projects/Kubecraft - Homelab OS - Part2/02 - VM with Rancher.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01 - The Proxmox Host"
+              "title": "02 - VM with Rancher"
             }
           }
         ]
@@ -185,8 +185,9 @@
   },
   "active": "4911892b225554fd",
   "lastOpenFiles": [
-    "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
     "1-projects/Kubecraft - Homelab OS - Part2/01 - The Proxmox Host.md",
+    "1-projects/Kubecraft - Homelab OS - Part2/02 - VM with Rancher.md",
+    "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
     "4-archives/tmux.md",
     "4-archives/Proxmox/Nexus - Proxmox LXC.md",
     "4-archives/KubeVirt - VMs managed by Kubernetes.md",
@@ -211,7 +212,6 @@
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/09 - Alerting.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/12 - Conclusion & Mock Exams.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/08 - Push Gateway.md",
-    "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/06 - Application Instrumentation.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/Prometheus_Certified_Associate-1.pdf",
     "Pasted image 20260921124949.png",
     "Pasted image 20260913153641.png",

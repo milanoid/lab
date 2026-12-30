@@ -1,0 +1,11 @@
+DNS records https://github.com/milanoid-labs/milanoid-net-terraform/pull/14
+
+VM ID 100 (4 CPU, 8GB RAM)
+
+
+```bash
+qm set 100 --cpuunits 1000
+qm config 100
+```
+
+- run the ubuntu server install wizard
