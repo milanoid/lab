@@ -11,3 +11,17 @@ Todo
 ---
 
 
+I'll use hpmini03 as my Proxmox host, no Hetzner renting:
+
+1. hw limits (i7-7700T - ok, 32 GB memory - tight, 1 nvme + 1 ssd - doable)
+2. hostname stays `hpmini03`, domain will be `hpmini03.milanoid.net`
+
+
+
+### Install Proxmox
+
+#### Disk layout
+
+nvme will have the OS Debian with 180 GB thin pool `data` (holds VM disks)
+
+
