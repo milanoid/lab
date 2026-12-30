@@ -24,4 +24,13 @@ I'll use hpmini03 as my Proxmox host, no Hetzner renting:
 
 nvme will have the OS Debian with 180 GB thin pool `data` (holds VM disks)
 
+The system has had Ubuntu Server installed already on ssd. Debian was installed alongside on the nvme first.
 
+- root user in `hpmini03 (proxmox)` LastPass
+
+
+ssh pubkey
+
+```bash
+root@hpmini03:/# ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub 256 SHA256:WmGMBUnK4JQ/C9A6+H1613bLJ4n41Fl1uHk4+RkrMeA root@hpmini03 (ED25519)
+```
