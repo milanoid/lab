@@ -49,3 +49,11 @@ curl -fsSL https://tailscale.com/install.sh | sh
 sudo tailscale up --accept-routes --accept-dns=false
 ip route get 10.160.0.1
 ```
+
+| Check | Result |
+|---|---|
+| Boot | Proxmox from the NVMe by default (`BootOrder: 000F,000A`), kernel `7.0.14-37-pve` |
+| Network | `vmbr0` on `10.160.0.1/24`, one NAT rule, no `interfaces.new` |
+| Firewall | Running; SSH and the Proxmox UI open only to your LAN and tailnet |
+| Tailscale | Route `10.160.0.0/24` active, and PR #12 is merged |
+| Storage | `local-lvm` empty and ready, about 174 GiB |
