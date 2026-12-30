@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-projects/Kubecraft - Homelab OS - Part2/02 - VM with Rancher.md",
+                "file": "1-projects/Kubecraft - Homelab OS - Part2/02 - Rancher's DNS name and its VM.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "02 - VM with Rancher"
+              "title": "02 - Rancher's DNS name and its VM"
+            }
+          },
+          {
+            "id": "31b18642d08861f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-projects/Kubecraft - Homelab OS - Part2/02 - Rancher's DNS name and its VM.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "02 - Rancher's DNS name and its VM"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -183,10 +201,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4911892b225554fd",
+  "active": "31b18642d08861f7",
   "lastOpenFiles": [
+    "1-projects/Kubecraft - Homelab OS - Part2/03 - Rancher on K3s.md",
+    "1-projects/Kubecraft - Homelab OS - Part2/02 - Rancher's DNS name and its VM.md",
     "1-projects/Kubecraft - Homelab OS - Part2/01 - The Proxmox Host.md",
-    "1-projects/Kubecraft - Homelab OS - Part2/02 - VM with Rancher.md",
     "1-projects/Kubecraft - Homelab OS - Part2/00 - Castra, project setup.md",
     "4-archives/tmux.md",
     "4-archives/Proxmox/Nexus - Proxmox LXC.md",
@@ -211,7 +230,6 @@
     "4-archives/Incident with expired cert.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/09 - Alerting.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/12 - Conclusion & Mock Exams.md",
-    "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/08 - Push Gateway.md",
     "4-archives/PCA (Prometheus) exam prep/kodekloud prep course/Prometheus_Certified_Associate-1.pdf",
     "Pasted image 20260921124949.png",
     "Pasted image 20260913153641.png",
