@@ -4,6 +4,7 @@ VM ID 100 (4 CPU, 8GB RAM)
 
 
 ```bash
+# priority
 qm set 100 --cpuunits 1000
 qm config 100
 ```
