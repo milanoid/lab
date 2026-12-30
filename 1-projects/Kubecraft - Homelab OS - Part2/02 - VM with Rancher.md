@@ -9,4 +9,4 @@ qm set 100 --cpuunits 1000
 qm config 100
 ```
 
-- run the ubuntu server install wizard
+- run the ubuntu server install wizard, user milan (password in praetorium LastPass )
